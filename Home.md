@@ -1,3 +1,3 @@
 Welcome to the VisitorAnalysisByVision wiki!
 
-![Alt Text](http://kyojs.com/assets/face_mask_recog.gif)
+![face_mask_recognition](https://github.com/tjsry0466/VisitorAnalysisByVision/blob/main/face_mask_recog.gif)
