@@ -6,5 +6,5 @@ VisitorAnalysisByVision 위키에 오신것을 환영합니다.
 
 ***
 # 사이즈가 가장 큰 얼굴 검출
-- 아래 동영상은 예시 이미지로 실제로는 좌측 상단의 얼굴 이미지를 표시하지 않습니다.
+- 아래 동영상은 예시 동영상으로 실제로는 좌측 상단의 얼굴 이미지를 표시하지 않습니다.
 ![extract_face](https://github.com/tjsry0466/VisitorAnalysisByVision/blob/main/extract_face.gif)
